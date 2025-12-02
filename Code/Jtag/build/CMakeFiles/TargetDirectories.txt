@@ -1,0 +1,3 @@
+/home/hunter/workspace/Code/CH32V307VCT6/Code/Jtag/build/CMakeFiles/Jtag.dir
+/home/hunter/workspace/Code/CH32V307VCT6/Code/Jtag/build/CMakeFiles/edit_cache.dir
+/home/hunter/workspace/Code/CH32V307VCT6/Code/Jtag/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,7 @@
+{
+  "files.associations": {
+    "*.rc": "shellscript",
+    "ch32v30x_it.h": "c",
+    "main.h": "c"
+  }
+}

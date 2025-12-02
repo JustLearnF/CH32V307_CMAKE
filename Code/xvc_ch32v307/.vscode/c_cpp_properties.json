@@ -1,0 +1,25 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/include",
+                "${workspaceFolder}/../../Peripheral/inc",
+                "${workspaceFolder}/../../Debug",
+                "${workspaceFolder}/../../Core",
+                "${workspaceFolder}/../../Thirdparty/tinyusb/src",
+                "${workspaceFolder}/../../Thirdparty/tinyusb/src/portable/wch"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "windowsSdkVersion": "10.0.26100.0",
+            "compilerPath": "/home/hunter/workspace/ToolChains/BareMetal/aarch32/bin/arm-none-eabi-gcc",
+            "intelliSenseMode": "linux-gcc-arm"
+        }
+    ],
+    "version": 4
+}

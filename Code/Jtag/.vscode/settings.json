@@ -1,0 +1,13 @@
+{
+  "files.associations": {
+    "*.rc": "shellscript",
+    "debug.h": "c",
+    "ch32v30x.h": "c",
+    "ch32v30x_it.h": "c",
+    "jtag_port.h": "c",
+    "main.h": "c",
+    "ch32v30x_usb.h": "c",
+    "ch32v30x_conf.h": "c",
+    "jtag.h": "c"
+  }
+}

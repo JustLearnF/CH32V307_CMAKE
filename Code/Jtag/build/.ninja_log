@@ -1,0 +1,13 @@
+# ninja log v6
+3	8	1742048998668047624	CMakeFiles/Jtag.dir/home/hunter/workspace/Code/CH32V307VCT6/Startup/startup_ch32v30x_D8C.S.obj	ce9ca80d737eb44f
+2	73	1742048998668047624	CMakeFiles/Jtag.dir/source/system_ch32v30x.c.obj	2f61d7b5f9fef563
+0	61	1742049039607479412	CMakeFiles/Jtag.dir/main.c.obj	936478fe7f63a7b9
+0	65	1742049039607479412	CMakeFiles/Jtag.dir/source/HARDWARE.c.obj	41147ac4c7d8d36
+1	73	1742049039607479412	CMakeFiles/Jtag.dir/source/JTAG_PORT.c.obj	40e8e23c776c3257
+1	308	1742049039607479412	CMakeFiles/Jtag.dir/source/JTAG.c.obj	41539df55c018c89
+1	50	1742049088718502940	CMakeFiles/Jtag.dir/source/ch32v30x_it.c.obj	40b8883b3c6c9095
+1	129	1742049088718502940	CMakeFiles/Jtag.dir/source/ch32v30x_usb_device.c.obj	8fdcbd514489e12a
+1	44	1742049113298142864	CMakeFiles/Jtag.dir/main.c.obj	936478fe7f63a7b9
+44	149	1742049113338139800	Jtag	11a63fc2190301d2
+2	102	1742049758423256846	CMakeFiles/Jtag.dir/source/system_ch32v30x.c.obj	2f61d7b5f9fef563
+102	206	1742049758524232515	Jtag	11a63fc2190301d2

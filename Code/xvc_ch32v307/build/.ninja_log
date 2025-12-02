@@ -1,0 +1,25 @@
+# ninja log v6
+3	7	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Startup/startup_ch32v30x_D8C.S.obj	179b3c6becc885c6
+2	49	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/source/ch32v30x_it.c.obj	70cc083d4e5c8007
+7	57	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/audio/audio_device.c.obj	f2c0b4d327ab90e6
+3	69	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/source/usb_descriptors.c.obj	9882c7aaa3bc89f
+3	74	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/source/system_ch32v30x.c.obj	b695e593fdf0b984
+2	75	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/source/handle_packet.c.obj	775d01a303441747
+1	77	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/main.c.obj	efe250e278ff98b3
+57	78	1744184901384797996	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/dfu/dfu_device.c.obj	4cb6db85af53c24b
+74	92	1744184901406233147	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/hid/hid_device.c.obj	6c82d7a21320b308
+75	97	1744184901406233147	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/midi/midi_device.c.obj	b081e612979154b5
+6	100	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/device/usbd_control.c.obj	c1477ff0f8c9852d
+69	101	1744184901395515571	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/dfu/dfu_rt_device.c.obj	c304e1d1d871ca59
+77	102	1744184901406233147	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/msc/msc_device.c.obj	1e48b385100074ac
+78	103	1744184901406233147	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/net/ecm_rndis_device.c.obj	2f785384892dc16e
+92	116	1744184901416950722	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/net/ncm_device.c.obj	f5c3866129aaa715
+101	118	1744184901427668298	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/video/video_device.c.obj	e15fef45eb80c666
+100	119	1744184901427668298	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/vendor/vendor_device.c.obj	a8b15050ad101d62
+97	120	1744184901427668298	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/usbtmc/usbtmc_device.c.obj	b9d3ac2211b5d667
+4	167	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/common/tusb_fifo.c.obj	40183fdb090bdcd9
+3	180	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/tusb.c.obj	e9b77869900f42df
+49	199	1744184901374080421	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/class/cdc/cdc_device.c.obj	bf066ca07bc4394b
+102	243	1744184901427668298	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/portable/wch/dcd_ch32_usbhs.c.obj	96708418f41af893
+4	316	1744184901331210119	CMakeFiles/xvc_ch32v307.dir/home/hunter/workspace/Code/CH32V307VCT6/Thirdparty/tinyusb/src/device/usbd.c.obj	f217b7b5bea7130e
+317	472	1744184901642019807	xvc_ch32v307	cc6e19f8ce3b8bfa

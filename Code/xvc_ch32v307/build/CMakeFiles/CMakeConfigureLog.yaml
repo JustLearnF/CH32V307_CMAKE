@@ -1,0 +1,259 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The target system is: Generic -  - riscv
+      The host system is: Linux - 5.15.153.1-microsoft-standard-WSL2 - x86_64
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The target system is: Generic -  - riscv
+      The host system is: Linux - 5.15.153.1-microsoft-standard-WSL2 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /home/hunter/workspace/ToolChains/BareMetal/wchriscv32/bin/riscv-none-elf-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/hunter/workspace/Code/CH32V307VCT6/Code/xvc_ch32v307/build/CMakeFiles/3.31.0-rc2/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:1237 (message)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineASMCompiler.cmake:135 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      GNU assembler (xPack GNU RISC-V Embedded GCC x86_64) 2.38
+      Copyright (C) 2022 Free Software Foundation, Inc.
+      This program is free software; you may redistribute it under the terms of
+      the GNU General Public License version 3 or later.
+      This program has absolutely no warranty.
+      This assembler was configured for a target of `riscv-none-elf'.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/hunter/workspace/Code/CH32V307VCT6/Code/xvc_ch32v307/build/CMakeFiles/CMakeScratch/TryCompile-uD0dLm"
+      binary: "/home/hunter/workspace/Code/CH32V307VCT6/Code/xvc_ch32v307/build/CMakeFiles/CMakeScratch/TryCompile-uD0dLm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/hunter/workspace/Code/CH32V307VCT6/Code/xvc_ch32v307/build/CMakeFiles/CMakeScratch/TryCompile-uD0dLm'
+        
+        Run Build Command(s): /usr/local/bin/ninja -v cmTC_a8e07
+        [1/2] /home/hunter/workspace/ToolChains/BareMetal/wchriscv32/bin/riscv-none-elf-gcc   -v -o CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj -c /usr/local/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/bin/riscv-none-elf-gcc
+        Target: riscv-none-elf
+        Configured with: /Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/sources/gcc-12.2.0/configure --prefix=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc --prefix=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc --infodir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/info --mandir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/man --htmldir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/html --pdfdir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=riscv-none-elf --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-nls --disable-shared --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-gmp=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/libs --with-newlib --with-pkgversion='xPack GNU RISC-V Embedded GCC x86_64' --with-gnu-as --with-gnu-ld --with-system-zlib --with-sysroot=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/riscv-none-elf --with-native-system-header-dir=/include --with-abi=ilp32 --with-arch=rv32imac --with-isa-spec=2.2 --enable-multilib
+        Thread model: single
+        Supported LTO compression algorithms: zlib
+        gcc version 12.2.0 (xPack GNU RISC-V Embedded GCC x86_64) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_a8e07.dir/'
+         /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/cc1 -quiet -v -iprefix /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/ -isysroot /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf /usr/local/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a8e07.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imac -mabi=ilp32 -misa-spec=2.2 -march=rv32imac -version -o /tmp/ccfpbdsJ.s
+        GNU C17 (xPack GNU RISC-V Embedded GCC x86_64) version 12.2.0 (riscv-none-elf)
+        	compiled by GNU C version 11.2.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/12.2.0/include"
+        ignoring nonexistent directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/usr/local/include"
+        ignoring duplicate directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/12.2.0/include-fixed"
+        ignoring duplicate directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/include"
+        ignoring duplicate directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/include
+         /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/include-fixed
+         /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/include
+        End of search list.
+        GNU C17 (xPack GNU RISC-V Embedded GCC x86_64) version 12.2.0 (riscv-none-elf)
+        	compiled by GNU C version 11.2.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: c44c51e372b062234ed4d60111ae97f0
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_a8e07.dir/'
+         /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/bin/as -v --traditional-format -march=rv32imac -march=rv32imac -mabi=ilp32 -misa-spec=2.2 -o CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj /tmp/ccfpbdsJ.s
+        GNU assembler version 2.38 (riscv-none-elf) using BFD version (xPack GNU RISC-V Embedded GCC x86_64) 2.38
+        COMPILER_PATH=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/bin/
+        LIBRARY_PATH=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.'
+        [2/2] : && /home/hunter/workspace/ToolChains/BareMetal/wchriscv32/bin/riscv-none-elf-gcc  -v CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj -o cmTC_a8e07   && :
+        Using built-in specs.
+        COLLECT_GCC=/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/bin/riscv-none-elf-gcc
+        COLLECT_LTO_WRAPPER=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/lto-wrapper
+        Target: riscv-none-elf
+        Configured with: /Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/sources/gcc-12.2.0/configure --prefix=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc --prefix=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc --infodir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/info --mandir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/man --htmldir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/html --pdfdir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=riscv-none-elf --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-nls --disable-shared --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-gmp=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/libs --with-newlib --with-pkgversion='xPack GNU RISC-V Embedded GCC x86_64' --with-gnu-as --with-gnu-ld --with-system-zlib --with-sysroot=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/riscv-none-elf --with-native-system-header-dir=/include --with-abi=ilp32 --with-arch=rv32imac --with-isa-spec=2.2 --enable-multilib
+        Thread model: single
+        Supported LTO compression algorithms: zlib
+        gcc version 12.2.0 (xPack GNU RISC-V Embedded GCC x86_64) 
+        COMPILER_PATH=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/bin/
+        LIBRARY_PATH=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a8e07' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'cmTC_a8e07.'
+         /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/collect2 -plugin /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/liblto_plugin.so -plugin-opt=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccywKWc0.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgloss -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf -melf32lriscv -o cmTC_a8e07 /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib/crt0.o /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtbegin.o -L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0 -L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc -L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib -L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/lib CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj -lgcc --start-group -lc -lgloss --end-group -lgcc /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a8e07' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'cmTC_a8e07.'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/include]
+          add: [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/include-fixed]
+          add: [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/include]
+        end of search list found
+        collapse include dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/include] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0/include]
+        collapse include dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/include-fixed] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0/include-fixed]
+        collapse include dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/include] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/riscv-none-elf/include]
+        implicit include dirs: [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0/include;/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0/include-fixed;/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/riscv-none-elf/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/hunter/workspace/Code/CH32V307VCT6/Code/xvc_ch32v307/build/CMakeFiles/CMakeScratch/TryCompile-uD0dLm']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/ninja -v cmTC_a8e07]
+        ignore line: [[1/2] /home/hunter/workspace/ToolChains/BareMetal/wchriscv32/bin/riscv-none-elf-gcc   -v -o CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj -c /usr/local/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/bin/riscv-none-elf-gcc]
+        ignore line: [Target: riscv-none-elf]
+        ignore line: [Configured with: /Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/sources/gcc-12.2.0/configure --prefix=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc --prefix=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc --infodir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/info --mandir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/man --htmldir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/html --pdfdir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=riscv-none-elf --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-nls --disable-shared --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-gmp=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/libs --with-newlib --with-pkgversion='xPack GNU RISC-V Embedded GCC x86_64' --with-gnu-as --with-gnu-ld --with-system-zlib --with-sysroot=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/riscv-none-elf --with-native-system-header-dir=/include --with-abi=ilp32 --with-arch=rv32imac --with-isa-spec=2.2 --enable-multilib]
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 12.2.0 (xPack GNU RISC-V Embedded GCC x86_64) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_a8e07.dir/']
+        ignore line: [ /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/cc1 -quiet -v -iprefix /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/ -isysroot /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf /usr/local/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a8e07.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imac -mabi=ilp32 -misa-spec=2.2 -march=rv32imac -version -o /tmp/ccfpbdsJ.s]
+        ignore line: [GNU C17 (xPack GNU RISC-V Embedded GCC x86_64) version 12.2.0 (riscv-none-elf)]
+        ignore line: [	compiled by GNU C version 11.2.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/12.2.0/include"]
+        ignore line: [ignoring nonexistent directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/12.2.0/include-fixed"]
+        ignore line: [ignoring duplicate directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/../../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/include"]
+        ignore line: [ignoring duplicate directory "/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/include]
+        ignore line: [ /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/include-fixed]
+        ignore line: [ /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 (xPack GNU RISC-V Embedded GCC x86_64) version 12.2.0 (riscv-none-elf)]
+        ignore line: [	compiled by GNU C version 11.2.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: c44c51e372b062234ed4d60111ae97f0]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_a8e07.dir/']
+        ignore line: [ /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/bin/as -v --traditional-format -march=rv32imac -march=rv32imac -mabi=ilp32 -misa-spec=2.2 -o CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj /tmp/ccfpbdsJ.s]
+        ignore line: [GNU assembler version 2.38 (riscv-none-elf) using BFD version (xPack GNU RISC-V Embedded GCC x86_64) 2.38]
+        ignore line: [COMPILER_PATH=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj' '-c' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.']
+        ignore line: [[2/2] : && /home/hunter/workspace/ToolChains/BareMetal/wchriscv32/bin/riscv-none-elf-gcc  -v CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj -o cmTC_a8e07   && :]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/bin/riscv-none-elf-gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/lto-wrapper]
+        ignore line: [Target: riscv-none-elf]
+        ignore line: [Configured with: /Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/sources/gcc-12.2.0/configure --prefix=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc --prefix=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc --infodir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/info --mandir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/man --htmldir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/html --pdfdir=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/share/doc/pdf --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu --target=riscv-none-elf --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-nls --disable-shared --disable-threads --disable-tls --enable-checking=release --enable-languages=c,c++,fortran --with-gmp=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/libs --with-newlib --with-pkgversion='xPack GNU RISC-V Embedded GCC x86_64' --with-gnu-as --with-gnu-ld --with-system-zlib --with-sysroot=/Host/home/wch/Work/riscv-none-elf-gcc-12.2.0-1/linux-x64/install/riscv-none-elf-gcc/riscv-none-elf --with-native-system-header-dir=/include --with-abi=ilp32 --with-arch=rv32imac --with-isa-spec=2.2 --enable-multilib]
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 12.2.0 (xPack GNU RISC-V Embedded GCC x86_64) ]
+        ignore line: [COMPILER_PATH=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/bin/]
+        ignore line: [LIBRARY_PATH=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib/:/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a8e07' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'cmTC_a8e07.']
+        link line: [ /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/collect2 -plugin /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/liblto_plugin.so -plugin-opt=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccywKWc0.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgloss -plugin-opt=-pass-through=-lgcc --sysroot=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf -melf32lriscv -o cmTC_a8e07 /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib/crt0.o /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtbegin.o -L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0 -L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc -L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib -L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/lib CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj -lgcc --start-group -lc -lgloss --end-group -lgcc /mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtend.o]
+          arg [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../libexec/gcc/riscv-none-elf/12.2.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccywKWc0.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgloss] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--sysroot=/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf] ==> ignore
+          arg [-melf32lriscv] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_a8e07] ==> ignore
+          arg [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib/crt0.o] ==> obj [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib/crt0.o]
+          arg [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtbegin.o] ==> obj [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtbegin.o]
+          arg [-L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0] ==> dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0]
+          arg [-L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc] ==> dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc]
+          arg [-L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib] ==> dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib]
+          arg [-L/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/lib] ==> dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/lib]
+          arg [CMakeFiles/cmTC_a8e07.dir/CMakeCCompilerABI.c.obj] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--start-group] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgloss] ==> lib [gloss]
+          arg [--end-group] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtend.o] ==> obj [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a8e07' '-march=rv32imac' '-mabi=ilp32' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'cmTC_a8e07.']
+        ignore line: []
+        ignore line: []
+        collapse obj [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib/crt0.o] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/riscv-none-elf/lib/crt0.o]
+        collapse obj [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtbegin.o] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0/crtbegin.o]
+        collapse obj [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/crtend.o] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0/crtend.o]
+        collapse library dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0]
+        collapse library dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc]
+        collapse library dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../lib/gcc/riscv-none-elf/12.2.0/../../../../riscv-none-elf/lib] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/riscv-none-elf/lib]
+        collapse library dir [/mnt/wsl/PHYSICALDRIVE1p1/ToolChains/BareMetal/wchriscv32/bin/../riscv-none-elf/lib] ==> [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/riscv-none-elf/lib]
+        implicit libs: [gcc;c;gloss;gcc]
+        implicit objs: [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/riscv-none-elf/lib/crt0.o;/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0/crtbegin.o;/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0/crtend.o]
+        implicit dirs: [/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc/riscv-none-elf/12.2.0;/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/lib/gcc;/home/hunter/workspace/ToolChains/BareMetal/wchriscv32/riscv-none-elf/lib]
+        implicit fwks: []
+      
+      
+...
